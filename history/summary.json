@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.burneykb.com.ico",
     "slug": "authelia",
     "status": "up",
-    "uptime": "94.77%",
+    "uptime": "94.78%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -13,7 +13,7 @@
     "time": 250,
     "timeDay": 176,
     "timeWeek": 173,
-    "timeMonth": 437,
+    "timeMonth": 448,
     "timeYear": 266,
     "dailyMinutesDown": {
       "2026-04-06": 78,
@@ -37,7 +37,7 @@
     "time": 223,
     "timeDay": 203,
     "timeWeek": 178,
-    "timeMonth": 211,
+    "timeMonth": 214,
     "timeYear": 230,
     "dailyMinutesDown": {
       "2026-04-06": 78,
@@ -61,7 +61,7 @@
     "time": 421,
     "timeDay": 293,
     "timeWeek": 251,
-    "timeMonth": 418,
+    "timeMonth": 427,
     "timeYear": 421,
     "dailyMinutesDown": {
       "2026-10-30": 1
@@ -81,7 +81,7 @@
     "time": 209,
     "timeDay": 158,
     "timeWeek": 143,
-    "timeMonth": 155,
+    "timeMonth": 157,
     "timeYear": 214,
     "dailyMinutesDown": {
       "2026-10-25": 1036,
@@ -103,7 +103,7 @@
     "time": 184,
     "timeDay": 147,
     "timeWeek": 136,
-    "timeMonth": 163,
+    "timeMonth": 165,
     "timeYear": 182,
     "dailyMinutesDown": {
       "2026-07-04": 167,
@@ -117,22 +117,22 @@
     "url": "https://fantasy.burneykb.com",
     "icon": "https://icons.duckduckgo.com/ip3/fantasy.burneykb.com.ico",
     "slug": "fantasy",
-    "status": "down",
-    "uptime": "98.49%",
-    "uptimeDay": "70.09%",
-    "uptimeWeek": "95.73%",
-    "uptimeMonth": "99.02%",
-    "uptimeYear": "99.17%",
+    "status": "up",
+    "uptime": "98.46%",
+    "uptimeDay": "57.27%",
+    "uptimeWeek": "93.90%",
+    "uptimeMonth": "98.60%",
+    "uptimeYear": "99.14%",
     "time": 208,
-    "timeDay": 141,
-    "timeWeek": 142,
-    "timeMonth": 165,
+    "timeDay": 168,
+    "timeWeek": 151,
+    "timeMonth": 168,
     "timeYear": 215,
     "dailyMinutesDown": {
       "2026-10-25": 1036,
       "2026-10-24": 1440,
       "2026-10-23": 1430,
-      "2026-12-24": 236,
+      "2026-12-24": 421,
       "2026-12-23": 195
     }
   }
